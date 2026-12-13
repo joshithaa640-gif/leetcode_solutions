@@ -1,6 +1,6 @@
 # 📝 Replace All Digits with Characters (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/replace-all-digits-with-characters/?envType=daily-question&envId=2026-12-13)
+🔗 [Problem Link](https://leetcode.com/problems/replace-all-digits-with-characters)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
