@@ -1,0 +1,7 @@
+    s=s+d;
+    div=div*10;
+} 
+
+   }
+return p-s;
+}
