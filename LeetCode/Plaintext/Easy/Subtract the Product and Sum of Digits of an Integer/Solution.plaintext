@@ -1,3 +1,7 @@
-   }
-
-}
+    p=p*d;
+    int d=(n/div)%10;
+{
+        while(div<=n)
+        int div=1,p=1,s=0;
+    public int subtractProductAndSum(int n) {
+class Solution {
