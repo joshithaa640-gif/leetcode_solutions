@@ -1,6 +1,6 @@
 # 📝 Subtract the Product and Sum of Digits of an Integer (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/)
+🔗 [Problem Link](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Plaintext-blue)
 
